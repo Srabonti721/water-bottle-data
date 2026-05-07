@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Water Bottle",
+    "brand": "HydroMax",
+    "price": 12.99,
+    "capacity": "750ml",
+    "color": "Blue",
+    "material": "Plastic",
+    "inStock": true,
+    "rating": 4.5,
+    "image": "https://img.drz.lazcdn.com/static/bd/p/6a9245669517e57729cf6dd1b4022daf.jpg_720x720q80.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Steel Thermo Bottle",
+    "brand": "CoolSip",
+    "price": 24.50,
+    "capacity": "1L",
+    "color": "Black",
+    "material": "Stainless Steel",
+    "inStock": true,
+    "rating": 4.8,
+    "image": "https://disnie.com.bd/public/uploads/all/3WeKC2hzbPWVPfS2coINNszZTS3Rx7rJ8mWyHNSZ.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Sports Water Bottle",
+    "brand": "FitLife",
+    "price": 18.75,
+    "capacity": "600ml",
+    "color": "Red",
+    "material": "BPA-Free Plastic",
+    "inStock": false,
+    "rating": 4.3,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ3_pNlkupBjEj0MZ_uQ8LHt5bCjWSMAbNw6vHvmnkry-d05-HKToJU8M&s=10"
+  },
+  {
+    "id": 4,
+    "name": "Glass Water Bottle",
+    "brand": "PureDrink",
+    "price": 15.99,
+    "capacity": "500ml",
+    "color": "Transparent",
+    "material": "Glass",
+    "inStock": true,
+    "rating": 4.6,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_OsLItCpfEoxGwXhM0SzAUnyEkAyAdf5ZEb0nGqTyS2U1gk42eLVK4D4h&s=10"
+  },
+  {
+    "id": 5,
+    "name": "Kids Water Bottle",
+    "brand": "TinySip",
+    "price": 10.25,
+    "capacity": "350ml",
+    "color": "Pink",
+    "material": "Plastic",
+    "inStock": true,
+    "rating": 4.4,
+    "image": "https://m.media-amazon.com/images/I/51y6kB188nL._AC_US1000_.jpg"
+  }
+]
